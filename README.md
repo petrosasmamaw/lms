@@ -60,8 +60,8 @@ LMS/
 ### 1. Clone and install
 
 ```bash
-git clone <your-repo-url>
-cd LMS
+git clone https://github.com/petrosasmamaw/lms.git
+cd lms
 
 npm install --prefix server
 npm install --prefix lms-client
